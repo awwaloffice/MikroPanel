@@ -34,7 +34,7 @@ const server = http.createServer(app);
 // ── Socket.IO ─────────────────────────────────────────
 const io = new Server(server, {
   cors: {
-    origin: process.env.FRONTEND_URL || 'http://localhost:3000',
+    origin: process.env.FRONTEND_URL || 'https://mikro-panel-frontend.vercel.app',
     methods: ['GET', 'POST'],
     credentials: true,
   },
@@ -159,7 +159,7 @@ io.on('connection', (socket) => {
 app.use(helmet({ contentSecurityPolicy: false }));
 
 app.use(cors({
-  origin: process.env.FRONTEND_URL || 'http://localhost:3000',
+  origin: process.env.FRONTEND_URL || 'https://mikro-panel-frontend.vercel.app',
   credentials: true,
 }));
 
