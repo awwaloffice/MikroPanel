@@ -6,9 +6,18 @@ export default defineConfig({
   server: {
     port: 3000,
     proxy: {
-      '/api': { target: 'http://localhost:5000', changeOrigin: true },
-      '/socket.io': { target: 'http://localhost:5000', ws: true },
-    }
+  '/api': {
+    target: 'https://mikropanel-backend.onrender.com',
+    changeOrigin: true,
+    secure: true,
+  },
+  '/socket.io': {
+    target: 'https://mikropanel-backend.onrender.com',
+    changeOrigin: true,
+    ws: true,
+    secure: true,
+  },
+}
   },
   build: { outDir: 'dist', sourcemap: false }
 })
