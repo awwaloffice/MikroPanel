@@ -7,12 +7,12 @@ export default defineConfig({
     port: 3000,
     proxy: {
   '/api': {
-    target: 'https://mikropanel-backend.onrender.com',
+    target: 'https://mikropanel-backend.onrender.com:5000',
     changeOrigin: true,
     secure: true,
   },
   '/socket.io': {
-    target: 'https://mikropanel-backend.onrender.com',
+    target: 'https://mikropanel-backend.onrender.com:5000',
     changeOrigin: true,
     ws: true,
     secure: true,
