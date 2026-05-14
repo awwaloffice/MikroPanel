@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "user_id": "52a1b41d-cf90-4def-a5c3-a357fbf9d6eb",
+    "router_id": null,
+    "action": "logout",
+    "module": "auth",
+    "details": null,
+    "ip_address": null,
+    "user_agent": null,
+    "created_at": "2026-05-14T15:18:58.249Z"
+  },
+  {
+    "id": 2,
+    "user_id": "52a1b41d-cf90-4def-a5c3-a357fbf9d6eb",
+    "router_id": null,
+    "action": "login",
+    "module": "auth",
+    "details": {
+      "success": true
+    },
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+    "created_at": "2026-05-14T15:19:18.143Z"
+  },
+  {
+    "id": 3,
+    "user_id": "52a1b41d-cf90-4def-a5c3-a357fbf9d6eb",
+    "router_id": null,
+    "action": "logout",
+    "module": "auth",
+    "details": null,
+    "ip_address": null,
+    "user_agent": null,
+    "created_at": "2026-05-14T15:21:42.262Z"
+  },
+  {
+    "id": 4,
+    "user_id": "52a1b41d-cf90-4def-a5c3-a357fbf9d6eb",
+    "router_id": null,
+    "action": "login",
+    "module": "auth",
+    "details": {
+      "success": true
+    },
+    "ip_address": "::1",
+    "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36",
+    "created_at": "2026-05-14T15:26:15.256Z"
+  }
+]

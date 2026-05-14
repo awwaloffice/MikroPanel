@@ -1,0 +1,193 @@
+{
+  "users": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "username": "superadmin",
+      "email": "admin@mikrotik-panel.local",
+      "password_hash": "$2a$12$TRrafLKcKSwgRxdV0QFUBe.VgnQXiImDNRlfVNxkdhJI1ceohT3/2",
+      "full_name": "Super Administrator",
+      "role": "superadmin",
+      "is_active": true,
+      "last_login": "2026-05-12T04:50:50.278Z",
+      "created_at": "2026-05-11T18:02:25.628Z",
+      "updated_at": "2026-05-12T04:50:50.278Z"
+    },
+    {
+      "id": "52a1b41d-cf90-4def-a5c3-a357fbf9d6eb",
+      "username": "Awwal",
+      "email": "mohd.awwal.2359@gmail.com",
+      "password_hash": "$2a$12$tognV3y9X3.2g8b5brCyyetJwKUyasm.rVFKsf/qhDMeY1vzzhlCi",
+      "full_name": "Awwal",
+      "role": "superadmin",
+      "is_active": true,
+      "last_login": "2026-05-14T15:26:15.255Z",
+      "created_at": "2026-05-11T18:16:59.657Z",
+      "updated_at": "2026-05-14T15:26:15.255Z"
+    },
+    {
+      "id": "89b42d64-2f7c-476c-9f8c-c5fe8ea7b9c1",
+      "username": "admin",
+      "email": "mohd@gmail.com",
+      "password_hash": "$2a$12$DPj5uSV2ITZa1.e8dSV.ueaMRjLqfX7Byl98HCyoSQ7Y9WRMOd4su",
+      "full_name": "admin",
+      "role": "admin",
+      "is_active": true,
+      "last_login": "2026-05-12T03:44:01.261Z",
+      "created_at": "2026-05-12T03:39:00.546Z",
+      "updated_at": "2026-05-12T03:44:01.261Z"
+    },
+    {
+      "id": "6329090e-c103-42c1-9235-65070b83857c",
+      "username": "read",
+      "email": "2359@gmail.com",
+      "password_hash": "$2a$12$kOH2yZDc3z0O/pCPcOA.ju/nawYbMlRVkoRanHbWa9eZo.4S3lVti",
+      "full_name": "read",
+      "role": "readonly",
+      "is_active": true,
+      "last_login": "2026-05-12T05:53:56.956Z",
+      "created_at": "2026-05-12T03:39:20.793Z",
+      "updated_at": "2026-05-12T05:53:56.956Z"
+    },
+    {
+      "id": "a067f017-c253-48ec-b046-4aaeba44be6c",
+      "username": "test",
+      "email": "aa@gmail.com",
+      "password_hash": "$2a$12$iaM35gpbrNmVEsUAN5kDXeFDwBhYbJEXaqcR3eRMk2YV3iHThsfey",
+      "full_name": "test",
+      "role": "write",
+      "is_active": true,
+      "last_login": "2026-05-12T05:51:40.950Z",
+      "created_at": "2026-05-12T05:50:05.922Z",
+      "updated_at": "2026-05-12T05:51:40.950Z"
+    }
+  ],
+  "refresh_tokens": [
+    {
+      "id": "cccdaa73-ab84-40c3-9a9c-6c2a9e9cb6cd",
+      "user_id": "52a1b41d-cf90-4def-a5c3-a357fbf9d6eb",
+      "token": "63859f75-8c45-403a-b99d-0e4ba8a89d11-3696ec46-d9c2-4ee2-afa4-af4faa38d13e",
+      "expires_at": "2026-05-19T08:25:11.558Z",
+      "created_at": "2026-05-12T08:25:11.558Z"
+    },
+    {
+      "id": "0264b6bc-2710-477b-b40d-8653067e34de",
+      "user_id": "52a1b41d-cf90-4def-a5c3-a357fbf9d6eb",
+      "token": "a69de939-79da-46d8-9714-2616d88ee85c-d48bd859-3b76-4cee-8acd-3cb6a0662447",
+      "expires_at": "2026-05-21T15:26:15.255Z",
+      "created_at": "2026-05-14T15:26:15.255Z"
+    }
+  ],
+  "routers": [
+    {
+      "id": "80badf1c-903e-4ca0-9f4e-3669df0cc542",
+      "name": "3001774",
+      "ip_address": "113.21.229.53",
+      "api_port": 872,
+      "api_username": "tsl",
+      "api_password": "tsl@#NOC",
+      "description": "",
+      "group_tag": "TSL-BW",
+      "identity": "3001774",
+      "model": "x86 Dell Inc. PowerEdge R720",
+      "ros_version": "7.16rc2 (testing)",
+      "board_name": "x86 Dell Inc. PowerEdge R720",
+      "is_active": true,
+      "last_seen": "2026-05-14T15:56:56.928Z",
+      "last_connected": "2026-05-14T15:26:34.731Z",
+      "status": "online",
+      "created_at": "2026-05-11T18:13:05.554Z",
+      "updated_at": "2026-05-14T15:56:56.928Z"
+    },
+    {
+      "id": "a6131e01-0e03-43cf-bd88-4ca3d69d1c36",
+      "name": "CHR-2",
+      "ip_address": "103.153.210.40",
+      "api_port": 110,
+      "api_username": "Awwal",
+      "api_password": "Aww@!2359",
+      "description": "",
+      "group_tag": "IDTL",
+      "identity": "IDEA-TECH-ROUTER-2",
+      "model": "CCR2116-12G-4S+",
+      "ros_version": "7.12.1 (stable)",
+      "board_name": "CCR2116-12G-4S+",
+      "is_active": true,
+      "last_seen": "2026-05-14T15:26:17.912Z",
+      "last_connected": "2026-05-14T15:26:17.912Z",
+      "status": "online",
+      "created_at": "2026-05-12T05:10:47.726Z",
+      "updated_at": "2026-05-14T15:26:17.912Z"
+    },
+    {
+      "id": "ee0f430a-cfd6-4b86-92a5-d35551c2dddb",
+      "name": "Router-3",
+      "ip_address": "103.153.210.48",
+      "api_port": 110,
+      "api_username": "Awwal",
+      "api_password": "Aww@!2359",
+      "description": "",
+      "group_tag": "IDTL",
+      "identity": "IDEA-TECH-ROUTER-3",
+      "model": "x86 INTEL",
+      "ros_version": "7.15.2 (stable)",
+      "board_name": "x86 INTEL",
+      "is_active": true,
+      "last_seen": "2026-05-14T15:26:18.745Z",
+      "last_connected": "2026-05-14T15:26:18.745Z",
+      "status": "online",
+      "created_at": "2026-05-12T05:29:38.487Z",
+      "updated_at": "2026-05-14T15:26:18.745Z"
+    },
+    {
+      "id": "d889e7d7-eaa3-493b-8967-7a7bd8610662",
+      "name": "Router-4",
+      "ip_address": "103.153.210.56",
+      "api_port": 110,
+      "api_username": "Awwal",
+      "api_password": "Aww@!2359",
+      "description": "",
+      "group_tag": "IDTL",
+      "identity": "IDEA-TECH-ROUTER-4",
+      "model": "CCR2116-12G-4S+",
+      "ros_version": "7.16.1 (stable)",
+      "board_name": "CCR2116-12G-4S+",
+      "is_active": true,
+      "last_seen": "2026-05-14T15:26:21.119Z",
+      "last_connected": "2026-05-14T15:26:21.119Z",
+      "status": "online",
+      "created_at": "2026-05-12T05:29:38.487Z",
+      "updated_at": "2026-05-14T15:26:21.119Z"
+    }
+  ],
+  "user_router_permissions": [
+    {
+      "id": "abd5601e-9231-420c-90f0-7a5da51d2558",
+      "user_id": "6329090e-c103-42c1-9235-65070b83857c",
+      "router_id": "80badf1c-903e-4ca0-9f4e-3669df0cc542",
+      "can_read": true,
+      "can_write": false,
+      "can_delete": false,
+      "created_at": "2026-05-12T03:42:34.956Z",
+      "updated_at": "2026-05-12T03:43:49.121Z"
+    },
+    {
+      "id": "87737c95-a08a-4f8c-95f1-46b6b34d5d62",
+      "user_id": "89b42d64-2f7c-476c-9f8c-c5fe8ea7b9c1",
+      "router_id": "80badf1c-903e-4ca0-9f4e-3669df0cc542",
+      "can_read": true,
+      "can_write": false,
+      "can_delete": false,
+      "created_at": "2026-05-12T03:42:34.966Z",
+      "updated_at": "2026-05-12T03:43:49.131Z"
+    }
+  ],
+  "user_module_permissions": [],
+  "scheduled_backups": [],
+  "backup_files": [],
+  "notifications": [],
+  "audit_settings": {
+    "auto_delete": true,
+    "retention_days": 60,
+    "max_logs": 5000
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "mikrotik-panel",
+  "version": "1.0.0",
+  "description": "MikroTik Multi Router Control Panel",
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+  "start": "node src/server.js",
+  "dev": "nodemon --watch src --ignore data --ignore logs --ignore \"*.log\" --ext js src/server.js",
+  "migrate": "node src/config/migrate.js",
+  "seed": "node src/config/seed.js"
+},
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
